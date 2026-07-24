@@ -1,0 +1,16 @@
+﻿{
+  "provider": "deepseek",
+  "api_key": "sk-4741c54728f143508e9be3dbfb8b4243",
+  "model": "",
+  "base_url": "",
+  "xf_appid": "ce50d0e4",
+  "xf_api_key": "4e16d9c4a46f856882d9be2f44c9d47",
+  "position": "Go后端开发",
+  "experience": "1-3年",
+  "project_context": "",
+  "answer_style": "keypoints",
+  "custom_prompt": "",
+  "opacity": 100,
+  "window_width": 433,
+  "window_height": 670
+}
